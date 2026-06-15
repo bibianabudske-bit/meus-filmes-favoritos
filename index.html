@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone - Os Sete Maravilhosos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <i class="fas fa-bars"></i>
+            <div class="logo">
+                <i class="fab fa-youtube" style="color: red; font-size: 24px;"></i>
+                <span>YouTube</span>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="search-box">
+                <input type="text" placeholder="Pesquisar">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <i class="fas fa-microphone mic"></i>
+        </div>
+        <div class="header-right">
+            <i class="fas fa-video"></i>
+            <i class="fas fa-th"></i>
+            <i class="fas fa-bell"></i>
+            <div class="user-avatar">M</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="video-container">
+            <div class="video-player">
+                <!-- Iframe do Filme/Trailer "Os Sete Maravilhosos" (The Magnificent Seven) -->
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    src="https://www.youtube.com/embed/nlXBaP7l5n4" 
+                    title="The Magnificent Seven (1960) | Official Trailer | MGM" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <h1>Os Sete Maravilhosos (The Magnificent Seven) - Trailer Oficial</h1>
+                <div class="video-stats">
+                    <div class="stats-left">
+                        <span>1.2M visualizações • 15 de jun. de 2026</span>
+                    </div>
+                    <div class="stats-right">
+                        <button><i class="fas fa-thumbs-up"></i> 45K</button>
+                        <button><i class="fas fa-thumbs-down"></i> DISLIKE</button>
+                        <button><i class="fas fa-share"></i> COMPARTILHAR</button>
+                        <button><i class="fas fa-download"></i> DOWNLOAD</button>
+                        <button><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                </div>
+                <hr>
+                <div class="channel-info">
+                    <div class="channel-profile">
+                        <div class="avatar">M</div>
+                        <div class="channel-details">
+                            <h3>MGM Studios</h3>
+                            <span>5.4M inscritos</span>
+                        </div>
+                    </div>
+                    <button class="subscribe-btn">INSCREVER-SE</button>
+                </div>
+                <div class="video-description">
+                    <p>Um clássico do faroeste. Sete pistoleiros são contratados por camponeses mexicanos para proteger sua vila de bandidos saqueadores.</p>
+                </div>
+            </div>
+        </section>
+
+        <aside class="recommendations">
+            <h2>Relacionados</h2>
+            <div id="movie-list" class="movie-grid">
+                <!-- Os boxes de filmes serão inseridos aqui via JavaScript -->
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
